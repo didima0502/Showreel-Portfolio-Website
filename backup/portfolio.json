@@ -1,0 +1,576 @@
+{
+  "name": "DIDIMA",
+  "headline": "깔끔하고 유머러스한 편집",
+  "bio": "콘텐츠의 매력을 살리는 영상 편집자 디디마입니다. 영상의 흐름과 타이밍, 자막과 연출을 고민하며 각 채널에 맞는 결과물을 만들어드립니다.",
+  "photo": "/api/image/ccdb28b5-9c95-4cf5-99c4-ab8595d856b3.png",
+  "career": "*닥터케첩 유튜브 채널 고정 편집자 [롱폼/숏폼/썸네일] (2025-12-16 ~ 현재)",
+  "tools": "Adobe Premiere Pro, Adobe Photoshop, Adobe After Effects",
+  "contact": "",
+  "groups": [
+    {
+      "id": "40f76ee4-9190-4980-a222-1373d0a0f6f9",
+      "title": "닥터케첩님 롱폼",
+      "description": "이터널리턴 유튜브 닥터케첩님의 롱폼",
+      "works": [
+        {
+          "id": "bd542e5a-3d34-4eab-9d52-ac8bf8b7750a",
+          "title": "카밀로와 결혼까지 생각했어~ | 이터널리턴",
+          "kind": "롱폼",
+          "description": "전체영상 컷편집 및 전체적인 편집",
+          "url": "https://youtu.be/w9LbUo1tUFA?si=zbpKB9lI_IPAjYpD",
+          "image": ""
+        },
+        {
+          "id": "48705547-6b7b-4342-859b-6290c20da66f",
+          "title": "\"블랙\"서바이벌 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "전채적인 컷편집 및 영상전체 모든 작업",
+          "url": "https://youtu.be/tFBaDYfTWR0?si=zdSgSKhwx-4xDKoK",
+          "image": ""
+        },
+        {
+          "id": "8018b7b1-3c1c-4d11-82e0-fc5608530bd6",
+          "title": "이리청년단의 노딱피하기 프로젝트 | 이리청년단",
+          "kind": "롱폼",
+          "description": "전체적인 모든작업",
+          "url": "https://youtu.be/CEtLANGN1dQ?si=cUrRn4icG67JF07a",
+          "image": ""
+        },
+        {
+          "id": "0ba6000b-fd5d-4b0d-96be-d30cc5cb6d5b",
+          "title": "이리 정지 풀리고 돌아와서 시청자랑 싸우는 스트리머 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "전체 편집 및 연출 포인트",
+          "url": "https://youtu.be/upPMgTsA3Us?si=Dzox-7lw_b3NEUd0",
+          "image": ""
+        },
+        {
+          "id": "1d3579ab-67d6-421a-b0ee-4056952aadae",
+          "title": "박현준 럼블아웃해 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "편집 전체 범위 및 연출 포인트",
+          "url": "https://youtu.be/s1a76-tCfqY?si=_H9WFUVZvhCfy-Ns",
+          "image": ""
+        },
+        {
+          "id": "78e14242-61d8-4468-a142-f1b8143cc103",
+          "title": "한번 보면 평생 쓰는 1분 띠아 콤보 마스터 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "전반적인 편집 및 연출 포인트",
+          "url": "https://youtu.be/YdXxK94vJrA?si=32IWjb-1_vcW_2uN",
+          "image": ""
+        },
+        {
+          "id": "86f02334-2696-4e99-af5a-d79113ea1817",
+          "title": "휠체어의 왕 신사해달님을 뵙습니다 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "",
+          "url": "https://youtu.be/bziqm-4s6sI?si=v5tVRhTQKyMJzWw_",
+          "image": ""
+        },
+        {
+          "id": "88217947-fc97-4cc6-834f-ee103e09e954",
+          "title": "3분만에 잡기술 마스터 루치아편",
+          "kind": "롱폼",
+          "description": "",
+          "url": "https://youtu.be/gSxXb2t_ci0?si=Mg8WhplQAsGRTcjD",
+          "image": ""
+        },
+        {
+          "id": "6c34575f-02c9-4151-925f-46d3da933efc",
+          "title": "합류하아 근숭이 | 이터널리턴",
+          "kind": "롱폼",
+          "description": "",
+          "url": "https://youtu.be/OqCupYX65co?si=W9yj_LgYxL2qNL0m",
+          "image": ""
+        },
+        {
+          "id": "2cfdd313-c9b1-45e4-9c41-d2d65c18c3c2",
+          "title": "유민 유저들은 다 잘생기고 성격도 좋다드라~ | 이터널리턴",
+          "kind": "롱폼",
+          "description": "",
+          "url": "https://youtu.be/1Ub7mt2BSaM?si=JV7pa1ubFgTFX82y",
+          "image": ""
+        },
+        {
+          "id": "9ba1ce1d-3d62-4519-b687-90be3bab32b6",
+          "title": "벨류는 높게~ 사출은 빠르게~ | 이터널리턴",
+          "kind": "롱폼",
+          "description": "",
+          "url": "https://youtu.be/c-KaSpWYN0o?si=a8ddF89JryTSewmY",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "4bab636b-7842-4f20-87a3-22eaae25303e",
+      "title": "닥터케첩님 숏폼",
+      "description": "이터널리턴 유튜브 닥터케첩님의 숏폼",
+      "works": [
+        {
+          "id": "b20e0b27-de4d-41e2-ba30-bdb98b3514e1",
+          "title": "실친들 내전 이터널리턴 커밍아웃",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/k9rmxl2P-e0?si=WwYCIskSxyfJEK1n",
+          "image": ""
+        },
+        {
+          "id": "da5f43f4-f958-4a2f-b32c-442693339b20",
+          "title": "실험체중 반이 이 벽이 넘어진다고..?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/uMM2iqBRtiU?si=6tch7gBKsKqasIzu",
+          "image": ""
+        },
+        {
+          "id": "b282a8de-eaab-4b1d-a889-e9bb4129ad4d",
+          "title": "이리 최강의 VF능력자는?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/spAfG3TpZEg?si=T5MMYHWJ3Rym6nOs",
+          "image": ""
+        },
+        {
+          "id": "1290f3ef-fbd9-41b6-a269-0c43fe243eec",
+          "title": "6시즌째 플레 탈출을 못하는 히스이..?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/Xz6V8HLl-ew?si=eMnvQn3fHI6hKzBS",
+          "image": ""
+        },
+        {
+          "id": "cd20871a-38cf-46c9-99c7-aaef574a5dc5",
+          "title": "멧돼지로 이 벽이 넘어진다고..?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/-xKuo9Q3f7w?si=NL-uF-Mx27EXemk9",
+          "image": ""
+        },
+        {
+          "id": "06dba2e5-2a6d-4fd0-aec8-90895c5e8e69",
+          "title": "펜리르 W로 이 벽이 넘어진다고..?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/2NVcfjCa4ww?si=5lrlNIX6ynSV_6k1",
+          "image": ""
+        },
+        {
+          "id": "4cb183f2-d221-497f-9570-f8a8753bc6fe",
+          "title": "괴렘은 실존한다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/2FsOdLJGn98?si=VCP84JGRUlSTXX9i",
+          "image": ""
+        },
+        {
+          "id": "31456ca7-9ad0-4bf8-a0e1-5606aeb89132",
+          "title": "이리 최고의 멘헤라",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/06IceT3vCjk?si=qHBDkkruFPGIZAOt",
+          "image": ""
+        },
+        {
+          "id": "dbc745dd-ee10-4238-ba59-e4caea370bac",
+          "title": "뎁마 7인궁",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/ZaTT7qG0nZU?si=TUL2TchEd8s17W6K",
+          "image": ""
+        },
+        {
+          "id": "7f3dce4d-a6fb-49c7-8199-9f8e1de8a156",
+          "title": "뎁마에게 만화 연출을 넣어보았다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/sA43d_qw1C4?si=SgxTvutuSC3HkbnU",
+          "image": ""
+        },
+        {
+          "id": "39632410-ef25-4447-a5f5-3b6fd18778b3",
+          "title": "니아의 정체는 ??이다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/M64uZwSEdLA?si=UVjM5-gH0efhYYqy",
+          "image": ""
+        },
+        {
+          "id": "8ecd2339-0d9c-43fc-914c-4c323c7d247a",
+          "title": "벨류는 높게 사출은 빠르게",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/sPjeZVPVZUw?si=7FsxD-FFzhIAKytD",
+          "image": ""
+        },
+        {
+          "id": "95c151f1-6156-4917-8e74-891e58c0ced0",
+          "title": "박현준 럼블아웃해 (미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/xf5pKmmt8OA?si=v3LyVvA8satLitR6",
+          "image": ""
+        },
+        {
+          "id": "fe3bd960-9755-41c2-bef0-f399dd5583a8",
+          "title": "기억을 되찾는 독타",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/79V8dAoLqz0?si=aqViHD2IZJN3J0QH",
+          "image": ""
+        },
+        {
+          "id": "a39bbe88-f3d3-4945-a45e-232d14bd0222",
+          "title": "이터널리턴 계정정지 (미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/EaVT6CFg3EY?si=WSINgvQMF0TgVSnM",
+          "image": ""
+        },
+        {
+          "id": "7611ee58-ca6f-4f33-a4b0-40e24d3def76",
+          "title": "유민과 친해지길 바례",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/hnyysna5QAI?si=rTWnwcakVnfqNYC7",
+          "image": ""
+        },
+        {
+          "id": "d6583717-dad7-4913-ae10-98e4e5b29628",
+          "title": "재키 피해자 시점",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/NlE_PsnEV8E?si=Fhxetp-0ApKRScdc",
+          "image": ""
+        },
+        {
+          "id": "e0be2c11-e3b8-4f21-af91-ccf3e8078144",
+          "title": "유민 유저들은 다 잘생기고 성격도 좋다드라~ (미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/oFNAJvEtCmw?si=J0hPzF990O7f7cX4",
+          "image": ""
+        },
+        {
+          "id": "73b6c23a-8a9c-49ea-9c09-4e885428e344",
+          "title": "이리 최고의 즐겜러",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/zE8De4LV-Q4?si=0emm7QHRRX1tBoz6",
+          "image": ""
+        },
+        {
+          "id": "d5231aaf-a82b-4630-a86c-65e13e5c9672",
+          "title": "나보다 이리 즐겁게 하는 사람 나와봐",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/DMv35C-hmY4?si=DGz9p936xNmCzm-P",
+          "image": ""
+        },
+        {
+          "id": "bfda5ab1-86a9-49dc-9d4e-a9f39270a2fe",
+          "title": "이리 최고의 즐겜러",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/zE8De4LV-Q4?si=_4nuOPiui_o5Wit7",
+          "image": ""
+        },
+        {
+          "id": "fa63e2e7-d4af-426d-85c3-1c313d820f36",
+          "title": "이리 너무 좋아 청년",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/cHNz9RC3O1w?si=WSndmcOoLtgI3Xi6",
+          "image": ""
+        },
+        {
+          "id": "4527275b-b121-4cd9-923e-5683326edb21",
+          "title": "이리 청년단 일상",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/OIouq16GmKE?si=egep-1v2jEjl2trW",
+          "image": ""
+        },
+        {
+          "id": "df891ae2-71e2-4444-a274-973b8be8798e",
+          "title": "합류하라 근숭이(미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/RLl4kMCYESk?si=-mQgQBMdNjM7wJ-x",
+          "image": ""
+        },
+        {
+          "id": "e3bae186-570a-4fb5-9b9b-4c7ee0a13808",
+          "title": "너처럼 눈치빠른 근숭이는..",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/XiI-Udm6Kaw?si=05OirxhBt0fNBu8l",
+          "image": ""
+        },
+        {
+          "id": "cce1878d-119b-4c69-89a0-1d33942109cc",
+          "title": "\"그 자리\"",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/Cg33_Kwjsss?si=vki36HpPfurzWD4u",
+          "image": ""
+        },
+        {
+          "id": "cd65b42a-95bf-4913-8ae9-05c8d42df4e9",
+          "title": "사청자 피셜 \"가끔\" 총명해지는 이리 유튜버",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/e3cKSDzsgt0?si=D_0Ijy-6wDCy6JAX",
+          "image": ""
+        },
+        {
+          "id": "8160291c-e7b2-4fe3-aeaf-00ec3211a7da",
+          "title": "사실 저희는 님블뉴런과 유착관계 였습니다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/dg5peZs-GN4?si=8eZdqa-oSEEVYAZX",
+          "image": ""
+        },
+        {
+          "id": "f08cddd6-8b64-4aa9-ada1-0bfa48f2eb6d",
+          "title": "신사 해달님을 뵙습니다 든..멘..!!",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/4YrSINtaLoQ?si=xNPZs742r_PF_3A4",
+          "image": ""
+        },
+        {
+          "id": "ed8983a9-c060-40d6-b20f-d7fca0f6e466",
+          "title": "성좌라도 상대하는줄 알았다 해적이다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/pUM1NK0Hk80?si=YSblGwDDHv6BFV6x",
+          "image": ""
+        },
+        {
+          "id": "44d27122-ac81-4d3b-bc61-5da2bb405e1b",
+          "title": "긍정형 인간과 부정형 인간",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/ArVfILbrvJ8?si=tnPBmNmlzhtbpmEf",
+          "image": ""
+        },
+        {
+          "id": "d3880f97-f42e-43f7-bd6e-56c04f6bd0b6",
+          "title": "얀에게는 공포게임",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/aOLipJ0rK4A?si=uNF9vei3Kw_CkVk2",
+          "image": ""
+        },
+        {
+          "id": "80822b64-6d49-4047-ba75-6be5cf5cce34",
+          "title": "\"블랙\"서바이벌(미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/rm8oQ5UsU4c?si=Zu5DlaZ0DtiVAbZc",
+          "image": ""
+        },
+        {
+          "id": "d4a06589-adb9-4a3a-aa34-9e5d282f354a",
+          "title": "내친구 독타는 입이리 마스터",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtu.be/lzxfPs2R7LY?si=34-fxxsnuXy7XDmD",
+          "image": ""
+        },
+        {
+          "id": "2412b1a7-7b46-4a7a-82dc-a92af6257e7b",
+          "title": "이리 최초 방관 카티야",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/u-3ipioyZ0Q?si=sKZ3ubYTRXnSx_ki",
+          "image": ""
+        },
+        {
+          "id": "8d2b31f4-b437-45b2-bc5e-b216adfc16de",
+          "title": "이리 플레이 타임 단위",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/GFyfe5Dq9Bo?si=GxZVO9tf_LM-1z6P",
+          "image": ""
+        },
+        {
+          "id": "7361e5ad-5cfb-4aae-ad23-f1811c002a1c",
+          "title": "레니가 이상형",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/7yvgG5vAwG0?si=smURfYYqRt-eyLvu",
+          "image": ""
+        },
+        {
+          "id": "9965d017-5db2-44ce-9b4a-c270e97c51fd",
+          "title": "에스텔 유저들이 보면 고소하는 영상",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/IHStoj9IQZM?si=sUrfqGht7grqUEvk",
+          "image": ""
+        },
+        {
+          "id": "e8eb8124-a49b-4c12-96ac-1dcd0cfa1804",
+          "title": "역시 유럽 귀족들이 하는게임",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/d_6HvMhmMHc?si=gtSGwBwbKARqGmNt",
+          "image": ""
+        },
+        {
+          "id": "7e205ca2-e0c3-4387-8d84-8d90608025d3",
+          "title": "마음씨는 다다익선",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/OHLO0oHqJOU?si=lmTjdpQjhDxlHn83",
+          "image": ""
+        },
+        {
+          "id": "5bb31e09-b1de-43df-bff6-081ebd596f3a",
+          "title": "이리 유저들 최고의 정모장소",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/N3OuQLCYieU?si=q5im6PrAgcY8Wpdo",
+          "image": ""
+        },
+        {
+          "id": "880b1dca-bc39-4dda-b394-b31e5bdace5c",
+          "title": "레니 유저에 대한 생각",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/htBFTv5-gPs?si=m1ZS-yzg1Bn3Cv_i",
+          "image": ""
+        },
+        {
+          "id": "64f2a0d1-5d72-47ea-8fd2-2d6e9fb48132",
+          "title": "마음의 크기가 포킹의 거리와 비례하는 게임",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/7fRgs8p3uNc?si=s3ccTREuzmDGsA7T",
+          "image": ""
+        },
+        {
+          "id": "b6bbf2c1-d2a2-400b-84ca-9d4550d24045",
+          "title": "분명 17살인데..?",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/njbKrqX3yM0?si=M3GhvgsiIqy81p7E",
+          "image": ""
+        },
+        {
+          "id": "e877400a-c220-4db2-9f41-3dee53f80b4c",
+          "title": "1대3 에선 앙살란떼를 배운 제가 더 유리합니다",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/PL_VZL9cAY8?si=kAOYC2s4oFmU2F_F",
+          "image": ""
+        },
+        {
+          "id": "8c71b913-61a9-4f83-9bd1-7e7ea5a87409",
+          "title": "3분만에 루치아 마스터",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/1RZHbHfyFJY?si=Uh3I9uBfmJ5esxgg",
+          "image": ""
+        },
+        {
+          "id": "e8d755be-98ea-4e14-9ebc-86ae7365b348",
+          "title": "내사랑 왕자님 카밀로 모음집",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/raHAw2S6v9g?si=yrKV8J3KFVaYtM-1",
+          "image": ""
+        },
+        {
+          "id": "e1c72c94-e218-42a7-9994-1b9220454f5e",
+          "title": "이리청년단의 노딱 피하기 프로젝트(미리보기)",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/PNaRHzABqh8?si=O-qLgvu-ocj1UL7Y",
+          "image": ""
+        },
+        {
+          "id": "f9c817df-ea21-49a7-a438-18b460106c8e",
+          "title": "코발트 1대1 피오라vs마르티나",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/7Cj_uhxaZWg?si=y2YUVi7WY30ytWqv",
+          "image": ""
+        },
+        {
+          "id": "9056eeb0-9935-4dbc-9a29-a3c7b0d347d4",
+          "title": "크레이버5 더 로열",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/kkYolNO2a48?si=-fKN79cLaU1PLyNU",
+          "image": ""
+        },
+        {
+          "id": "d00f59ad-2a3b-4e87-b843-84638f59b3ae",
+          "title": "크레이버의 최고점",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/kdKGlMFlJss?si=YcRsHGkKoyLjjwXR",
+          "image": ""
+        },
+        {
+          "id": "26a9495f-e875-4350-a553-4426de9b1acb",
+          "title": "동인남 둘의 페르소나5 조커공개 반응",
+          "kind": "숏폼",
+          "description": "",
+          "url": "https://youtube.com/shorts/hjEwpl0njes?si=7QMJw6Ap-1cu4bJS",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "20dacb1f-f2fb-42e1-8a82-00d0e3140717",
+      "title": "썸네일",
+      "description": "여러 채널의 썸네일 모음",
+      "works": [
+        {
+          "id": "900dca60-369b-4b59-b6e1-218616ef070c",
+          "title": "",
+          "kind": "썸네일",
+          "description": "",
+          "url": "",
+          "image": "/api/image/26f244d2-bd00-4b0b-b410-d16314dd21a2.png"
+        },
+        {
+          "id": "c0afc5ec-5806-481f-96bb-44434109052a",
+          "title": "",
+          "kind": "썸네일",
+          "description": "",
+          "url": "",
+          "image": "/api/image/8f8b0e1d-124d-498f-a379-0edaa2da6fa3.png"
+        },
+        {
+          "id": "31b2d668-b227-4956-a05e-df256ee7d963",
+          "title": "",
+          "kind": "썸네일",
+          "description": "",
+          "url": "",
+          "image": "/api/image/3e47ae4e-5b06-4bf0-ac97-431d02cc613e.png"
+        },
+        {
+          "id": "53a925ff-5a6c-411f-ad31-a2e3a809f674",
+          "title": "",
+          "kind": "썸네일",
+          "description": "",
+          "url": "",
+          "image": "/api/image/d69b278e-f64d-4ddf-a12a-39959cce58ff.png"
+        },
+        {
+          "id": "4e6126ed-4ea8-4131-9576-40a80d583e03",
+          "title": "",
+          "kind": "썸네일",
+          "description": "",
+          "url": "",
+          "image": "/api/image/adcd89ba-81f1-42f7-b3f9-27bbaf6fc09e.png"
+        }
+      ]
+    }
+  ]
+}
